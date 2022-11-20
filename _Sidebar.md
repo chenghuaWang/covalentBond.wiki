@@ -9,6 +9,8 @@
 
 ## Getting Started
 
+### 1. [挂载虚拟设备](https://github.com/chenghuaWang/covalentBond/wiki/%E6%8C%82%E8%BD%BD%E8%99%9A%E6%8B%9F%E8%AE%BE%E5%A4%87)
+
 ## API reference
 
 ### [Lua API](https://github.com/chenghuaWang/covalentBond/wiki/Lua-API)
