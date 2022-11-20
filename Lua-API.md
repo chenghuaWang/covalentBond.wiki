@@ -4,7 +4,7 @@
 
 namespace Cb. 
 
-All other namespaces, functions, classes, enumerates, etc belongs to covalent bound lib is in `Cb` namespace.
+All other namespaces, functions, classes, enumerates, etc, which belongs to covalent bound lib is in `Cb` namespace.
 
 ### `F`
 
@@ -35,6 +35,10 @@ Including the basic datatype of covalent bound lib.
 @return: cbShape<2>(row, col)
 
 @ownership: CPP Runtime. This function will return a std::shared_ptr of cbShape<2>.
+
+[view source code, cpp](https://github.com/chenghuaWang/covalentBond/blob/e27629d90dd62802f9c83bafa99e1241f4f59b1d/src/core/server/task/cbTable.hpp#L191)
+
+[view binding place](https://github.com/chenghuaWang/covalentBond/blob/e27629d90dd62802f9c83bafa99e1241f4f59b1d/src/core/server/task/luaEngine.cpp#L19)
 
 ### Cb.F.makeShapeCol(col)
 
