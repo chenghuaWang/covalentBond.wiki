@@ -34,7 +34,7 @@ Including the basic datatype of covalent bound lib.
 
 @return: cbShape<2>(row, col)
 
-@ownership: CPP Runtime. This function will return a std::shared_ptr of cbShape<2>.
+@ownership: CPP functions bind to Lua. return is CPP Runtime. This function will return a std::shared_ptr of cbShape<2>.
 
 [view source code, cpp](https://github.com/chenghuaWang/covalentBond/blob/e27629d90dd62802f9c83bafa99e1241f4f59b1d/src/core/server/task/cbTable.hpp#L191)
 
@@ -48,6 +48,10 @@ Including the basic datatype of covalent bound lib.
 
 @ownership: CPP functions bind to Lua. return is CPP Runtime. This function will return a std::shared_ptr of cbShape<2>.
 
+[view source code, cpp](https://github.com/chenghuaWang/covalentBond/blob/e27629d90dd62802f9c83bafa99e1241f4f59b1d/src/core/server/task/cbTable.hpp#L177)
+
+[view binding place](https://github.com/chenghuaWang/covalentBond/blob/e27629d90dd62802f9c83bafa99e1241f4f59b1d/src/core/server/task/luaEngine.cpp#L20)
+
 ### Cb.F.makeShapeRow(row)
 
 @param: row int32_t
@@ -55,6 +59,10 @@ Including the basic datatype of covalent bound lib.
 @return: cbShape<2>(row, 1)
 
 @ownership: CPP functions bind to Lua. Return is CPP Runtime. This function will return a std::shared_ptr of cbShape<2>.
+
+[view source code, cpp](https://github.com/chenghuaWang/covalentBond/blob/e27629d90dd62802f9c83bafa99e1241f4f59b1d/src/core/server/task/cbTable.hpp#L164)
+
+[view binding place](https://github.com/chenghuaWang/covalentBond/blob/e27629d90dd62802f9c83bafa99e1241f4f59b1d/src/core/server/task/luaEngine.cpp#L21)
 
 ### Cb.F.PackedCellsToVec(...)
 
