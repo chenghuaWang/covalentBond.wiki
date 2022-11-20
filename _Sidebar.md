@@ -10,3 +10,5 @@
 ## Getting Started
 
 ## API reference
+
+### [Lua API](https://github.com/chenghuaWang/covalentBond/wiki/Lua-API)
