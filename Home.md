@@ -2,6 +2,25 @@
 
 欢迎访问 共价键 的中文维基
 
+# Toc
+
+## Introduction
+### [Check on GitPage](https://chenghuawang.github.io/covalentBond/)
+
+### [Doxygen Docs](https://chenghuawang.github.io/covalentBond/doxygen/html/index.html)
+
+### [项目详细设计文档](https://github.com/chenghuaWang/covalentBond/wiki/%E9%A1%B9%E7%9B%AE%E8%AF%A6%E7%BB%86%E8%AE%BE%E8%AE%A1%E6%96%87%E6%A1%A3)
+
+~~不怎么会写，但作为系统设计开发又不得不有的文档~~ :joy:
+
+## Getting Started
+
+### 1. [挂载虚拟设备](https://github.com/chenghuaWang/covalentBond/wiki/%E6%8C%82%E8%BD%BD%E8%99%9A%E6%8B%9F%E8%AE%BE%E5%A4%87)
+
+## API reference
+
+### [Lua API](https://github.com/chenghuaWang/covalentBond/wiki/Lua-API)
+
 # 什么是 “共价键”？
 
 “共价键” 是一个 我们设计的 **数据中间件** 的命名，这个数据中间件是 2022-2023 秋季的系统设计开发大作业，由七牛命题。
