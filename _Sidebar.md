@@ -11,6 +11,8 @@
 
 ### 1. [挂载虚拟设备](https://github.com/chenghuaWang/covalentBond/wiki/%E6%8C%82%E8%BD%BD%E8%99%9A%E6%8B%9F%E8%AE%BE%E5%A4%87)
 
+### 2. [添加计算图](https://github.com/chenghuaWang/covalentBond/wiki/%E6%B7%BB%E5%8A%A0%E8%AE%A1%E7%AE%97%E5%9B%BE)
+
 ## API reference
 
 ### [Lua API](https://github.com/chenghuaWang/covalentBond/wiki/Lua-API)
