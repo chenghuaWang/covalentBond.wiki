@@ -51,7 +51,7 @@ node_vd_2 = ThisGraph:createVirtualDeviceNode(1);
 node_vd_1:addQuery("SELECT * FROM runoob_tbl;");
 node_vd_2:addQuery("SELECT * FROM runoob_tbl_2;");
 
-node_vd_combine = ThisGraph:createCombineNode({"PrimaryKey1", "PrimaryKey2"});
+node_vd_combine = ThisGraph:createCombineNode({"PrimaryKey1", "PrimaryKey2"}, "NewTable");
 node_vd_1:PointTo(cb.F.refNode(node_vd_combine));
 node_vd_2:PointTo(cb.F.refNode(node_vd_combine));
 
