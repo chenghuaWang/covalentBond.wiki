@@ -92,7 +92,19 @@ Including the basic datatype of covalent bound lib.
 
 @param primaryKeys c++ vector<string>
 
-@newTableName String.
+@param newTableName String.
+
+@return None
+
+@ownership: Lua native functions. 
+
+### Cb.Op.FilterOp(baseOpPtr, primaryKeys, newTableName)
+
+@param baseOpPtr The backend will pass value to it automatically.
+
+@param judgeMethod lua function's ptr
+
+@param modifyMethod lua function's ptr
 
 @return None
 
