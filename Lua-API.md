@@ -86,4 +86,16 @@ Including the basic datatype of covalent bound lib.
 
 ## `Cb.Op`
 
+### Cb.Op.CombineOp(baseOpPtr, primaryKeys, newTableName)
+
+@param baseOpPtr The backend will pass value to it automatically.
+
+@param primaryKeys c++ vector<string>
+
+@newTableName String.
+
+@return None
+
+@ownership: Lua native functions. 
+
 ## `Cb.Data`
