@@ -67,6 +67,7 @@ function myCombineOp(baseOpPtr, primaryKeys)
 end
 
 node_vd_combine.overrideFunc(myCombineOp);
+ThisGraph:addCacheServer(ThisGraph:createRedisCachingNode(0));
 ```
 
 # 开发环境
