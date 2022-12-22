@@ -13,6 +13,8 @@
 
 ### 2. [添加计算图](https://github.com/chenghuaWang/covalentBond/wiki/%E6%B7%BB%E5%8A%A0%E8%AE%A1%E7%AE%97%E5%9B%BE)
 
+### 3. [获得可视化计算图](https://github.com/chenghuaWang/covalentBond/wiki/%E8%8E%B7%E5%8F%96%E5%8F%AF%E8%A7%86%E5%8C%96%E7%9A%84%E8%AE%A1%E7%AE%97%E5%9B%BE)
+
 ## API reference
 
 ### [Lua API](https://github.com/chenghuaWang/covalentBond/wiki/Lua-API)
