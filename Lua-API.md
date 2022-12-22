@@ -84,6 +84,8 @@ Including the basic datatype of covalent bound lib.
 
 [view source code](https://github.com/chenghuaWang/covalentBond/blob/e27629d90dd62802f9c83bafa99e1241f4f59b1d/scripts/libCB.lua#L28)
 
+### TODO
+
 ## `Cb.Op`
 
 ### Cb.Op.CombineOp(baseOpPtr, primaryKeys, newTableName)
@@ -110,4 +112,8 @@ Including the basic datatype of covalent bound lib.
 
 @ownership: Lua native functions. 
 
+### TODO
+
 ## `Cb.Data`
+
+### TODO
